@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo"></div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Search Amazon">
+    <button>🔍</button>
+  </div>
+
+  <div class="nav-links">
+    <p>Hello, Sign in</p>
+    <p>Returns & Orders</p>
+    <p>🛒 Cart: <span id="cart-count">0</span></p>
+  </div>
+
+  <button id="darkToggle">🌙</button>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p>Welcome to Amazon Clone</p>
+  </div>
+</section>
+
+<section class="products">
+  <div class="card">
+    <img src="images/box1.jpg">
+    <h3>Gaming Setup</h3>
+    <button onclick="addToCart('Gaming Setup')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/box2.jpg">
+    <h3>Home Essentials</h3>
+    <button onclick="addToCart('Home Essentials')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/box3.jpg">
+    <h3>Electronics</h3>
+    <button onclick="addToCart('Electronics')">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="images/box4.jpg">
+    <h3>Fashion</h3>
+    <button onclick="addToCart('Fashion')">Add to Cart</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Amazon Clone Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
